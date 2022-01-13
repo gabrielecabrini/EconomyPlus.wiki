@@ -27,13 +27,13 @@ This list will be updated everytime I want to add something based on my ideas or
 
 ___
 ### Metrics
-//player //servers
+[//]: # (player //servers)
 EconomyPlus collects anonymous server statistics through bStats, and open source statistic service for Minecraft software. It doesn't collect any data such as IPs, players's usernames, passwords and everything regarding this type of things, but it just collects world area where the plugin is used, by how many server it's used, total amount of players in all servers that are using the pluign, and some technical specification of the servers. Most important it doesn't consume any resource as it collects the data every 30 minutes.  
 [**bStats page**]
 
 In case you want to disable this feature go in /plugins/bStats/config.yml and set enabled to false. (Why would you want to disable it?)
 
-//immagine del trend bStats
+[//]: # (immagine del trend bStats)
 
    [Discord]: <https://discord.gg/YVT44sCH>
    [VAULT]: <https://www.spigotmc.org/resources/vault.34315/>
