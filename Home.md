@@ -38,6 +38,6 @@ In case you want to disable this feature go in /plugins/bStats/config.yml and se
    [Discord]: <https://discord.gg/YVT44sCH>
    [VAULT]: <https://www.spigotmc.org/resources/vault.34315/>
    [EconomyPlus]: <https://www.spigotmc.org/resources/economyplus.92975/>
-   [LINK]: <https://github.com/CuzImLqve/TEST/wiki/Commands,-Permissions,-Placeholders-and-Config>
+   [LINK]: <https://github.com/ItsWagPvP/EconomyPlus/wiki/Editing-Commands,-Permissions,-Placeholders-and-Config>
    [**bStats page**]: <https://bstats.org/plugin/bukkit/EconomyPlus/11565>
    
